@@ -1,0 +1,3 @@
+In order to run Codepoems you must disable Gatekeeper, because I don't have 99usd for Tim Cook...
+
+![](http://i.imgur.com/9n4PPSq.png)
